@@ -7,3 +7,4 @@ Sistema inteligente para gestión de reservaciones en restaurantes
 - Alan Axel Cardona Rodriguez (Scrum Master)
 - Isaac Máximo Ortega Moreno (Líder Técnico/UX/UI)
 - Angel De Jesus Garcia Lopez (DBA/DevOps)
+# Rama develop - Entorno de integracion
